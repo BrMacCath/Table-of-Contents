@@ -111,6 +111,7 @@ This project uses [semver](http://semver.org/).
 
 | version | Date        | Notes                    |
 | ------- | ----------  | ------------------------ |
+| `3.3.3` | 2026-12-23  | Refactored code to Obsidian formatting  |
 | `3.3.2` | 2026-10-08  | Migrated to Declarative Settings  |
 | `3.3.1` | 2026-10-07  | Adjusted settings to Obsidian formatting  |
 | `3.3.0` | 2026-10-07  | Added vitest tests to code  |
